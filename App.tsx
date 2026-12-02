@@ -23,7 +23,7 @@ function TodoScreen() {
         <TextInput
           style={styles.input}
           placeholder="Add a new task"
-          placeholderTextColor="#999"
+          placeholderTextColor="#8d8c8c"
           value={text}
           onChangeText={setText}
         />
@@ -76,22 +76,22 @@ const styles = StyleSheet.create({
   },
   input: {
     flex: 1,
-    fontSize: 18,
+    fontSize: 16,
     marginRight: 10,
     borderWidth: 1,
-    borderColor: '#ccc',
+    borderColor: '#e0d4d4',
     borderRadius: 6,
     padding: 10,
   },
   addButton: {
-    backgroundColor: '#007aff',
+    backgroundColor: '#0b79ee',
     paddingHorizontal: 16,
     paddingVertical: 12,
     borderRadius: 6,
   },
   addButtonText: {
     color: 'white',
-    fontSize: 18,
+    fontSize: 16,
     fontWeight: 'bold',
   },
 });

@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "vko5reduce",
-    "slug": "vko5reduce",
+    "name": "reduce",
+    "slug": "reduce",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
